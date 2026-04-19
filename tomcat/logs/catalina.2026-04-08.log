@@ -1,0 +1,125 @@
+08-Apr-2026 11:51:14.161 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.87
+08-Apr-2026 11:51:14.166 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Mar 11 2024 10:12:34 UTC
+08-Apr-2026 11:51:14.166 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.87.0
+08-Apr-2026 11:51:14.167 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+08-Apr-2026 11:51:14.167 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+08-Apr-2026 11:51:14.167 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+08-Apr-2026 11:51:14.167 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Eclipse Adoptium\jdk-17.0.14.7-hotspot
+08-Apr-2026 11:51:14.167 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17.0.14+7
+08-Apr-2026 11:51:14.167 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Eclipse Adoptium
+08-Apr-2026 11:51:14.167 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\inder\OneDrive\Desktop\crime\apache-tomcat-9.0.87
+08-Apr-2026 11:51:14.167 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\inder\OneDrive\Desktop\crime\apache-tomcat-9.0.87
+08-Apr-2026 11:51:14.180 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+08-Apr-2026 11:51:14.180 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+08-Apr-2026 11:51:14.180 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+08-Apr-2026 11:51:14.180 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+08-Apr-2026 11:51:14.180 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+08-Apr-2026 11:51:14.181 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\inder\OneDrive\Desktop\crime\apache-tomcat-9.0.87\conf\logging.properties
+08-Apr-2026 11:51:14.181 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+08-Apr-2026 11:51:14.181 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+08-Apr-2026 11:51:14.181 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+08-Apr-2026 11:51:14.181 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+08-Apr-2026 11:51:14.181 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\inder\OneDrive\Desktop\crime\apache-tomcat-9.0.87
+08-Apr-2026 11:51:14.181 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\inder\OneDrive\Desktop\crime\apache-tomcat-9.0.87
+08-Apr-2026 11:51:14.181 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\inder\OneDrive\Desktop\crime\apache-tomcat-9.0.87\temp
+08-Apr-2026 11:51:14.181 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Eclipse Adoptium\jdk-17.0.14.7-hotspot\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Eclipse Adoptium\jdk-17.0.14.7-hotspot\bin;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\HP\HP One Agent;C:\MinGW\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\inder\AppData\Local\Microsoft\WindowsApps;C:\Users\inder\AppData\Local\Programs\Microsoft VS Code\bin;C:\Program Files\JetBrains\IntelliJ IDEA 2020.2.4\bin;;C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2024.3.4.1\bin;;C:\Users\inder\AppData\Local\GitHubDesktop\bin;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\cmd;C:\Users\inder\AppData\Local\Python\bin;C:\Users\inder\AppData\Local\Programs\Antigravity\bin;.]
+08-Apr-2026 11:51:14.388 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+08-Apr-2026 11:51:14.408 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [388] milliseconds
+08-Apr-2026 11:51:14.453 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+08-Apr-2026 11:51:14.454 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.87]
+08-Apr-2026 11:51:14.462 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\inder\OneDrive\Desktop\crime\apache-tomcat-9.0.87\webapps\docs]
+08-Apr-2026 11:51:14.759 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\inder\OneDrive\Desktop\crime\apache-tomcat-9.0.87\webapps\docs] has finished in [297] ms
+08-Apr-2026 11:51:14.760 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\inder\OneDrive\Desktop\crime\apache-tomcat-9.0.87\webapps\examples]
+08-Apr-2026 11:51:15.144 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\inder\OneDrive\Desktop\crime\apache-tomcat-9.0.87\webapps\examples] has finished in [384] ms
+08-Apr-2026 11:51:15.144 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\inder\OneDrive\Desktop\crime\apache-tomcat-9.0.87\webapps\host-manager]
+08-Apr-2026 11:51:15.175 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\inder\OneDrive\Desktop\crime\apache-tomcat-9.0.87\webapps\host-manager] has finished in [31] ms
+08-Apr-2026 11:51:15.175 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\inder\OneDrive\Desktop\crime\apache-tomcat-9.0.87\webapps\manager]
+08-Apr-2026 11:51:15.226 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\inder\OneDrive\Desktop\crime\apache-tomcat-9.0.87\webapps\manager] has finished in [51] ms
+08-Apr-2026 11:51:15.226 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\inder\OneDrive\Desktop\crime\apache-tomcat-9.0.87\webapps\ROOT]
+08-Apr-2026 11:51:15.276 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\inder\OneDrive\Desktop\crime\apache-tomcat-9.0.87\webapps\ROOT] has finished in [50] ms
+08-Apr-2026 11:51:15.282 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+08-Apr-2026 11:51:15.331 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [922] milliseconds
+08-Apr-2026 13:24:58.931 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.87
+08-Apr-2026 13:24:58.940 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Mar 11 2024 10:12:34 UTC
+08-Apr-2026 13:24:58.940 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.87.0
+08-Apr-2026 13:24:58.940 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+08-Apr-2026 13:24:58.942 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+08-Apr-2026 13:24:58.942 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+08-Apr-2026 13:24:58.942 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Eclipse Adoptium\jdk-17.0.14.7-hotspot
+08-Apr-2026 13:24:58.942 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17.0.14+7
+08-Apr-2026 13:24:58.942 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Eclipse Adoptium
+08-Apr-2026 13:24:58.944 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\inder\OneDrive\Desktop\crime\apache-tomcat-9.0.87
+08-Apr-2026 13:24:58.944 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\inder\OneDrive\Desktop\crime\apache-tomcat-9.0.87
+08-Apr-2026 13:24:58.960 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+08-Apr-2026 13:24:58.960 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+08-Apr-2026 13:24:58.960 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+08-Apr-2026 13:24:58.960 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+08-Apr-2026 13:24:58.960 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+08-Apr-2026 13:24:58.960 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\inder\OneDrive\Desktop\crime\apache-tomcat-9.0.87\conf\logging.properties
+08-Apr-2026 13:24:58.960 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+08-Apr-2026 13:24:58.960 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+08-Apr-2026 13:24:58.960 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+08-Apr-2026 13:24:58.960 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+08-Apr-2026 13:24:58.960 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\inder\OneDrive\Desktop\crime\apache-tomcat-9.0.87
+08-Apr-2026 13:24:58.960 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\inder\OneDrive\Desktop\crime\apache-tomcat-9.0.87
+08-Apr-2026 13:24:58.960 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\inder\OneDrive\Desktop\crime\apache-tomcat-9.0.87\temp
+08-Apr-2026 13:24:58.966 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Eclipse Adoptium\jdk-17.0.14.7-hotspot\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Eclipse Adoptium\jdk-17.0.14.7-hotspot\bin;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\HP\HP One Agent;C:\MinGW\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\inder\AppData\Local\Microsoft\WindowsApps;C:\Users\inder\AppData\Local\Programs\Microsoft VS Code\bin;C:\Program Files\JetBrains\IntelliJ IDEA 2020.2.4\bin;;C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2024.3.4.1\bin;;C:\Users\inder\AppData\Local\GitHubDesktop\bin;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\cmd;C:\Users\inder\AppData\Local\Python\bin;C:\Users\inder\AppData\Local\Programs\Antigravity\bin;.]
+08-Apr-2026 13:24:59.322 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+08-Apr-2026 13:24:59.363 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [741] milliseconds
+08-Apr-2026 13:24:59.424 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+08-Apr-2026 13:24:59.424 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.87]
+08-Apr-2026 13:24:59.444 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\inder\OneDrive\Desktop\crime\apache-tomcat-9.0.87\webapps\docs]
+08-Apr-2026 13:24:59.823 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\inder\OneDrive\Desktop\crime\apache-tomcat-9.0.87\webapps\docs] has finished in [379] ms
+08-Apr-2026 13:24:59.824 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\inder\OneDrive\Desktop\crime\apache-tomcat-9.0.87\webapps\examples]
+08-Apr-2026 13:25:00.727 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\inder\OneDrive\Desktop\crime\apache-tomcat-9.0.87\webapps\examples] has finished in [902] ms
+08-Apr-2026 13:25:00.727 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\inder\OneDrive\Desktop\crime\apache-tomcat-9.0.87\webapps\host-manager]
+08-Apr-2026 13:25:00.788 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\inder\OneDrive\Desktop\crime\apache-tomcat-9.0.87\webapps\host-manager] has finished in [61] ms
+08-Apr-2026 13:25:00.789 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\inder\OneDrive\Desktop\crime\apache-tomcat-9.0.87\webapps\manager]
+08-Apr-2026 13:25:00.844 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\inder\OneDrive\Desktop\crime\apache-tomcat-9.0.87\webapps\manager] has finished in [53] ms
+08-Apr-2026 13:25:00.844 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\inder\OneDrive\Desktop\crime\apache-tomcat-9.0.87\webapps\ROOT]
+08-Apr-2026 13:25:00.949 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\inder\OneDrive\Desktop\crime\apache-tomcat-9.0.87\webapps\ROOT] has finished in [104] ms
+08-Apr-2026 13:25:00.957 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+08-Apr-2026 13:25:01.039 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [1674] milliseconds
+08-Apr-2026 15:15:31.107 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.87
+08-Apr-2026 15:15:31.114 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Mar 11 2024 10:12:34 UTC
+08-Apr-2026 15:15:31.114 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.87.0
+08-Apr-2026 15:15:31.114 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+08-Apr-2026 15:15:31.114 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+08-Apr-2026 15:15:31.114 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+08-Apr-2026 15:15:31.115 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Eclipse Adoptium\jdk-17.0.14.7-hotspot
+08-Apr-2026 15:15:31.115 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17.0.14+7
+08-Apr-2026 15:15:31.115 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Eclipse Adoptium
+08-Apr-2026 15:15:31.115 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\inder\OneDrive\Desktop\crime\tomcat
+08-Apr-2026 15:15:31.115 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\inder\OneDrive\Desktop\crime\tomcat
+08-Apr-2026 15:15:31.136 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+08-Apr-2026 15:15:31.136 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+08-Apr-2026 15:15:31.138 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+08-Apr-2026 15:15:31.138 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+08-Apr-2026 15:15:31.139 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+08-Apr-2026 15:15:31.139 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\inder\OneDrive\Desktop\crime\tomcat\conf\logging.properties
+08-Apr-2026 15:15:31.139 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+08-Apr-2026 15:15:31.142 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+08-Apr-2026 15:15:31.143 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+08-Apr-2026 15:15:31.143 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+08-Apr-2026 15:15:31.143 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\inder\OneDrive\Desktop\crime\tomcat
+08-Apr-2026 15:15:31.143 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\inder\OneDrive\Desktop\crime\tomcat
+08-Apr-2026 15:15:31.143 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\inder\OneDrive\Desktop\crime\tomcat\temp
+08-Apr-2026 15:15:31.159 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Eclipse Adoptium\jdk-17.0.14.7-hotspot\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Eclipse Adoptium\jdk-17.0.14.7-hotspot\bin;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\HP\HP One Agent;C:\MinGW\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\inder\AppData\Local\Microsoft\WindowsApps;C:\Users\inder\AppData\Local\Programs\Microsoft VS Code\bin;C:\Program Files\JetBrains\IntelliJ IDEA 2020.2.4\bin;;C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2024.3.4.1\bin;;C:\Users\inder\AppData\Local\GitHubDesktop\bin;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\cmd;C:\Users\inder\AppData\Local\Python\bin;C:\Users\inder\AppData\Local\Programs\Antigravity\bin;c:\Users\inder\.antigravity\extensions\vscjava.vscode-java-debug-0.58.5-universal\bundled\scripts\noConfigScripts;.]
+08-Apr-2026 15:15:31.527 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+08-Apr-2026 15:15:31.572 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [713] milliseconds
+08-Apr-2026 15:15:31.667 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+08-Apr-2026 15:15:31.668 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.87]
+08-Apr-2026 15:15:31.678 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\inder\OneDrive\Desktop\crime\tomcat\webapps\docs]
+08-Apr-2026 15:15:32.241 WARNING [main] org.apache.catalina.util.SessionIdGeneratorBase.createSecureRandom Creation of SecureRandom instance for session ID generation using [SHA1PRNG] took [146] milliseconds.
+08-Apr-2026 15:15:32.281 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\inder\OneDrive\Desktop\crime\tomcat\webapps\docs] has finished in [603] ms
+08-Apr-2026 15:15:32.283 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\inder\OneDrive\Desktop\crime\tomcat\webapps\examples]
+08-Apr-2026 15:15:33.028 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\inder\OneDrive\Desktop\crime\tomcat\webapps\examples] has finished in [744] ms
+08-Apr-2026 15:15:33.030 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\inder\OneDrive\Desktop\crime\tomcat\webapps\host-manager]
+08-Apr-2026 15:15:33.122 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\inder\OneDrive\Desktop\crime\tomcat\webapps\host-manager] has finished in [91] ms
+08-Apr-2026 15:15:33.127 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\inder\OneDrive\Desktop\crime\tomcat\webapps\manager]
+08-Apr-2026 15:15:33.219 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\inder\OneDrive\Desktop\crime\tomcat\webapps\manager] has finished in [93] ms
+08-Apr-2026 15:15:33.223 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\inder\OneDrive\Desktop\crime\tomcat\webapps\ROOT]
+08-Apr-2026 15:15:34.159 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+08-Apr-2026 15:15:34.178 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\inder\OneDrive\Desktop\crime\tomcat\webapps\ROOT] has finished in [954] ms
+08-Apr-2026 15:15:34.190 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+08-Apr-2026 15:15:34.360 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [2785] milliseconds

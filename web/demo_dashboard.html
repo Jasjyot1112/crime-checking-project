@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crime Management Dashboard API Mock</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+
+    <header>
+        <h1>CMS Nexus <span style="font-size: 0.5em; color: #facc15;">UI DEMO</span></h1>
+        <div>
+            <span style="margin-right: 15px; color: var(--text-muted); font-size: 0.9rem;">System Active</span>
+            <button class="btn-outline" onclick="alert('Public reporting portal opening...')">Public Report</button>
+        </div>
+    </header>
+
+    <main class="dashboard-grid">
+        <aside class="sidebar glass-panel">
+            <h3 style="margin-bottom: 20px; color: var(--text-muted);">COMMAND CENTER</h3>
+            <button class="btn" style="text-align: left;">📋 Dashboard Overview</button>
+            <button class="btn btn-outline" style="text-align: left; border: none; color: var(--text-main);">➕ Assign Case Queue</button>
+            <button class="btn btn-outline" style="text-align: left; border: none; color: var(--text-main);">🚨 Priority Alerts</button>
+            <button class="btn btn-outline" style="text-align: left; border: none; color: var(--text-main);">🕸️ Criminal Network (Graph)</button>
+        </aside>
+
+        <section class="main-content glass-panel">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+                <h2>Active Case Feed (API Feed)</h2>
+                <div>
+                    <button class="btn" style="padding: 8px 16px; font-size: 0.9rem;">Sort by Priority</button>
+                    <button class="btn btn-danger" style="padding: 8px 16px; font-size: 0.9rem;" onclick="addDummyCase()">+ New Incident</button>
+                </div>
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Case ID</th>
+                            <th>Priority</th>
+                            <th>Crime Type</th>
+                            <th>Location</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td style="color: var(--text-muted);">#001</td>
+                            <td><span style="color: var(--danger);">🔥 9/10</span></td>
+                            <td style="font-weight: 600;">Armed Robbery</td>
+                            <td>Downtown 5th Ave</td>
+                            <td><span class="status open">OPEN</span></td>
+                            <td><button class="btn-outline" style="padding: 4px 10px; font-size: 0.8rem;">Investigate</button></td>
+                        </tr>
+                        <tr>
+                            <td style="color: var(--text-muted);">#002</td>
+                            <td>3/10</td>
+                            <td style="font-weight: 600;">Vandalism</td>
+                            <td>Central Park</td>
+                            <td><span class="status closed">CLOSED</span></td>
+                            <td><button class="btn-outline" style="padding: 4px 10px; font-size: 0.8rem;">Review</button></td>
+                        </tr>
+                        <tr>
+                            <td style="color: var(--text-muted);">#003</td>
+                            <td><span style="color: var(--danger);">🔥 8/10</span></td>
+                            <td style="font-weight: 600;">Cyber Fraud</td>
+                            <td>Financial District</td>
+                            <td><span class="status pending">PENDING</span></td>
+                            <td><button class="btn-outline" style="padding: 4px 10px; font-size: 0.8rem;">Investigate</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

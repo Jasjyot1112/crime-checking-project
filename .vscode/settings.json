@@ -1,0 +1,6 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "apache-tomcat-9.0.87/lib/**/*.jar"
+    ]
+}
